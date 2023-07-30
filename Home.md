@@ -8,7 +8,7 @@ Prerequisites
 Creating test environment
 
     Clone the repo:
-    https://github.com/aswanthpp/Analysis-of-DDoS-Attacks-in-SDN-Environments
+
     Copy the following files from src folder:
     (a) Packet-Generation/traffic.py
     (b) Packet-Generation/attack.py
